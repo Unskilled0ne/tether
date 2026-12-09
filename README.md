@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `tether` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # tether
 
 **A redirect validator that proves — in CI — it keeps `?next=` targets on-site and blocks every off-site bypass.**
